@@ -1,0 +1,358 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-18T13:07:14+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-18T13:07:14+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 000578 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000578 --output ./derivatives bash './code/run.sh' '.' '000578' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000578/draft/dandiset.yaml?versionId=Cga9J0jC9UnUVOTJY8qfkHsJ0gvLmp8B'"...
+2026-12-18T13:07:14+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000578 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-3-3/sub-EXP2-3-3_ses-EXP2-3-3_ecephys+image/a46b60fa-45b3-4168-a6cf-44461549f34a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-3-4/sub-EXP2-3-4_ses-EXP2-3-4_ecephys+image/b44159d8-9dcc-4256-8197-ba847e8d201e_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-3-5/sub-EXP2-3-5_ses-EXP2-3-5_ecephys+image/e4f7ac94-af00-4f4a-832a-d55cbeecc062_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-1/sub-EXP2-4-1_ses-EXP2-4-1_ecephys+image/229312b8-f275-4ab7-9738-3408f6f9272f_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-10/sub-EXP2-4-10_ses-EXP2-4-10_ecephys+image/a754500f-69e5-4807-9b34-745819e1f964_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-11/sub-EXP2-4-11_ses-EXP2-4-11_ecephys+image/1588ff0f-3b71-4b3d-ae08-f60bd886354f_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-12/sub-EXP2-4-12_ses-EXP2-4-12_ecephys+image/f71f7f91-57ac-41b7-896e-d8cfd3e38748_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-14/sub-EXP2-4-14_ses-EXP2-4-14_ecephys+image/c1bfcde6-fbed-4926-bd26-64ff18ce72c0_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-15/sub-EXP2-4-15_ses-EXP2-4-15_ecephys+image/1e690ed2-6d49-44e8-9b90-7fd03544c9ab_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-16/sub-EXP2-4-16_ses-EXP2-4-16_ecephys+image/ac1bdf58-0fec-4024-8b89-ff199a120478_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-17/sub-EXP2-4-17_ses-EXP2-4-17_ecephys+image/f2b5f2fd-fe1b-4924-a517-6c3c11a8f2df_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-18/sub-EXP2-4-18_ses-EXP2-4-18_ecephys+image/e5021b53-3a51-44d8-9c62-96e93f6790bf_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-19/sub-EXP2-4-19_ses-EXP2-4-19_ecephys+image/576d40b3-4a4d-4eac-94cf-f9cfac25d637_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-20/sub-EXP2-4-20_ses-EXP2-4-20_ecephys+image/f7bdd2a2-33d9-4fe1-8aa8-eb6f4ba0007e_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-3/sub-EXP2-4-3_ses-EXP2-4-3_ecephys+image/ffc7f4f8-d7d3-4262-abf6-04539c16cae5_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-4/sub-EXP2-4-4_ses-EXP2-4-4_ecephys+image/27535115-4008-4394-b6db-37d9c4f9b764_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-5/sub-EXP2-4-5_ses-EXP2-4-5_ecephys+image/463d8051-1c79-472f-ade7-e8733799eb5e_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-6/sub-EXP2-4-6_ses-EXP2-4-6_ecephys+image/c45deba5-036e-411d-8440-15468dc5b08a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-7/sub-EXP2-4-7_ses-EXP2-4-7_ecephys+image/79f1f9dd-88c0-4fb0-9fa0-4e93b16108c3_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-9/sub-EXP2-4-9_ses-EXP2-4-9_ecephys+image/7de5c4c1-ead0-41e7-ae60-5cf4f849d7d6_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-01/sub-EXP3-0-Pfus-01_ses-EXP3-0-Pfus-01_ecephys+image/af18376d-f4de-41c9-842a-0e89e71c5fcc_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-07/sub-EXP3-0-Pfus-07_ses-EXP3-0-Pfus-07_ecephys+image/7c1ddaed-ec13-4b80-9c4f-3f52a2f78172_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-08/sub-EXP3-0-Pfus-08_ses-EXP3-0-Pfus-08_ecephys+image/bb502d1f-05a0-4e52-9613-fe78c28c5b65_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-09/sub-EXP3-0-Pfus-09_ses-EXP3-0-Pfus-09_ecephys+image/41715791-0ea4-4dbb-8927-bc2cd65afcda_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-10/sub-EXP3-0-Pfus-10_ses-EXP3-0-Pfus-10_ecephys+image/341c4ba7-7280-4f2b-86fb-f1792237475b_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-11/sub-EXP3-0-Pfus-11_ses-EXP3-0-Pfus-11_ecephys+image/485c60de-058f-4c52-b040-dee8938368df_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-12/sub-EXP3-0-Pfus-12_ses-EXP3-0-Pfus-12_ecephys+image/f93d3bbb-082d-4999-a639-01e8627f80a9_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-8-Aug-25/sub-8-Aug-25_ses-8-Aug-25_ecephys+image/92efd298-3d88-4d8d-89f6-133f2f5982e2_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-CR36/sub-CR36_ses-CR36_ecephys+image/33aaca45-9599-4c4e-8945-ae2af5571f97_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-14-Aug-25/sub-14-Aug-25_ses-14-Aug-25_ecephys+image/5ceaca1e-c1ea-4624-a90f-0691cd27653d_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-NH1/sub-NH1_ses-NH1_ecephys+image/2302e053-7055-47e5-9ec6-5b995ab58e73_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-CR36/sub-CR36_ses-CR36_ecephys+image/88d256aa-4433-4e91-b0e0-000e4d33a3e6_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-8-Aug-25/sub-8-Aug-25_ses-8-Aug-25_ecephys+image/c3a8152b-70c4-47b2-87dd-dadb180a8197_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-14-Aug-25/sub-14-Aug-25_ses-14-Aug-25_ecephys+image/0b78fa50-c80e-47d4-92dd-c540d14f4707_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-3-3/sub-EXP2-3-3_ses-EXP2-3-3_ecephys+image/784d98ff-bb6e-4d90-a921-6bd95780b27b_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-3-4/sub-EXP2-3-4_ses-EXP2-3-4_ecephys+image/57c4b7d3-0a02-410b-87e9-969c65d12806_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-3-3/sub-EXP2-3-3_ses-EXP2-3-3_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-3-5/sub-EXP2-3-5_ses-EXP2-3-5_ecephys+image/40bafcb2-790b-4e17-b80d-0f0b3f19603a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-3-4/sub-EXP2-3-4_ses-EXP2-3-4_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-1/sub-EXP2-4-1_ses-EXP2-4-1_ecephys+image/f5f0c71c-9757-4a1c-a0a1-e5b12cd3e73e_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-3-5/sub-EXP2-3-5_ses-EXP2-3-5_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-10/sub-EXP2-4-10_ses-EXP2-4-10_ecephys+image/57118a26-7316-4c5b-ac50-c6c2f2a43745_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-14-Aug-25/sub-14-Aug-25_ses-14-Aug-25_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-8-Aug-25/sub-8-Aug-25_ses-8-Aug-25_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-11/sub-EXP2-4-11_ses-EXP2-4-11_ecephys+image/f4970c6d-d8a0-403d-bad9-e32c40c00c62_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-CR36/sub-CR36_ses-CR36_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-12/sub-EXP2-4-12_ses-EXP2-4-12_ecephys+image/2e34096b-fac1-4f59-b3df-7c650890ad7b_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-14/sub-EXP2-4-14_ses-EXP2-4-14_ecephys+image/6f8a3a9c-9f34-414e-a2f4-956933cd6838_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-1/sub-EXP2-4-1_ses-EXP2-4-1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-15/sub-EXP2-4-15_ses-EXP2-4-15_ecephys+image/e527d5a6-cc05-419d-af11-60bca9d8750f_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-10/sub-EXP2-4-10_ses-EXP2-4-10_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-16/sub-EXP2-4-16_ses-EXP2-4-16_ecephys+image/6d9368db-9230-4d9e-8b7c-9722e8a9f8f2_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-12/sub-EXP2-4-12_ses-EXP2-4-12_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-15/sub-EXP2-4-15_ses-EXP2-4-15_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-17/sub-EXP2-4-17_ses-EXP2-4-17_ecephys+image/c896e0fc-11f1-4736-a6f4-02e408927608_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-18/sub-EXP2-4-18_ses-EXP2-4-18_ecephys+image/0ce1d5d1-3fb1-4128-87d1-f9f3101b7c7a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-14/sub-EXP2-4-14_ses-EXP2-4-14_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-11/sub-EXP2-4-11_ses-EXP2-4-11_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-19/sub-EXP2-4-19_ses-EXP2-4-19_ecephys+image/791660b3-767c-4d76-880d-9fe4fa83631a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-20/sub-EXP2-4-20_ses-EXP2-4-20_ecephys+image/960f0bbf-4620-495f-ad5d-a72569046489_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-16/sub-EXP2-4-16_ses-EXP2-4-16_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-3/sub-EXP2-4-3_ses-EXP2-4-3_ecephys+image/0ed1a53c-810f-4a26-ab0f-55eb1a57a99c_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-17/sub-EXP2-4-17_ses-EXP2-4-17_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-4/sub-EXP2-4-4_ses-EXP2-4-4_ecephys+image/4585744d-9731-4d1c-ba62-261def158b12_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-19/sub-EXP2-4-19_ses-EXP2-4-19_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-5/sub-EXP2-4-5_ses-EXP2-4-5_ecephys+image/af7076a2-2e84-4e88-bb75-87f7292f6ee0_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-18/sub-EXP2-4-18_ses-EXP2-4-18_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-20/sub-EXP2-4-20_ses-EXP2-4-20_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-6/sub-EXP2-4-6_ses-EXP2-4-6_ecephys+image/f2b5e571-3af0-422c-ada3-3d62338abfcf_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-7/sub-EXP2-4-7_ses-EXP2-4-7_ecephys+image/338652bc-04bf-474c-8375-24549c548400_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-3/sub-EXP2-4-3_ses-EXP2-4-3_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-9/sub-EXP2-4-9_ses-EXP2-4-9_ecephys+image/133d4373-c08e-4cce-a142-6f1c08dd3982_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-4/sub-EXP2-4-4_ses-EXP2-4-4_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-01/sub-EXP3-0-Pfus-01_ses-EXP3-0-Pfus-01_ecephys+image/316d91b7-2180-47bd-96db-b506cbf3c834_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-5/sub-EXP2-4-5_ses-EXP2-4-5_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-07/sub-EXP3-0-Pfus-07_ses-EXP3-0-Pfus-07_ecephys+image/228567fe-2a9d-4dcb-a500-3a2e10104df1_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-6/sub-EXP2-4-6_ses-EXP2-4-6_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-08/sub-EXP3-0-Pfus-08_ses-EXP3-0-Pfus-08_ecephys+image/7e1be045-6c37-4ed2-9733-95e81525a510_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-7/sub-EXP2-4-7_ses-EXP2-4-7_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-09/sub-EXP3-0-Pfus-09_ses-EXP3-0-Pfus-09_ecephys+image/81b40a78-c340-4314-aed8-af28bab2cf78_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-01/sub-EXP3-0-Pfus-01_ses-EXP3-0-Pfus-01_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP2-4-9/sub-EXP2-4-9_ses-EXP2-4-9_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-10/sub-EXP3-0-Pfus-10_ses-EXP3-0-Pfus-10_ecephys+image/ed8a5e94-554b-432d-a1b1-67e3691f3e6a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-11/sub-EXP3-0-Pfus-11_ses-EXP3-0-Pfus-11_ecephys+image/60602a52-0ed6-42cb-9a6c-aa81b5615854_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-07/sub-EXP3-0-Pfus-07_ses-EXP3-0-Pfus-07_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-12/sub-EXP3-0-Pfus-12_ses-EXP3-0-Pfus-12_ecephys+image/dda595e1-dc86-4635-a726-1fa69c7c7fe2_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-08/sub-EXP3-0-Pfus-08_ses-EXP3-0-Pfus-08_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-NH1/sub-NH1_ses-NH1_ecephys+image/8e64f578-2d80-4f3d-b498-97735f19dc78_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-10/sub-EXP3-0-Pfus-10_ses-EXP3-0-Pfus-10_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-09/sub-EXP3-0-Pfus-09_ses-EXP3-0-Pfus-09_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-11/sub-EXP3-0-Pfus-11_ses-EXP3-0-Pfus-11_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-EXP3-0-Pfus-12/sub-EXP3-0-Pfus-12_ses-EXP3-0-Pfus-12_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000578/sub-NH1/sub-NH1_ses-NH1_ecephys+image.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 93)
+Registered 93 of 93 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000578 (--missing-file-content=stream, -J 8) ===
+2026-12-18 13:07:21,828 [    INFO] Validating 93 files
+2026-12-18 13:07:46,571 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:07:47,891 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:07:59,411 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:07:59,456 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:07:59,479 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:08:00,018 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:08:00,297 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:08:00,944 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:08:01,842 [    INFO] [1/93] sub-EXP3-0-Pfus-07/sub-EXP3-0-Pfus-07_ses-EXP3-0-Pfus-07_ecephys+image.nwb: 1 issue
+2026-12-18 13:08:02,131 [    INFO] [2/93] sub-EXP3-0-Pfus-12/sub-EXP3-0-Pfus-12_ses-EXP3-0-Pfus-12_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:08:24,964 [    INFO] [3/93] sub-EXP2-4-9/sub-EXP2-4-9_ses-EXP2-4-9_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:08:25,418 [    INFO] [4/93] sub-EXP2-4-4/sub-EXP2-4-4_ses-EXP2-4-4_ecephys+image.nwb: 1 issue
+2026-12-18 13:08:26,223 [    INFO] [5/93] sub-EXP2-4-18/sub-EXP2-4-18_ses-EXP2-4-18_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:08:26,357 [    INFO] [6/93] sub-EXP2-4-6/sub-EXP2-4-6_ses-EXP2-4-6_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:08:26,968 [    INFO] [7/93] sub-EXP2-4-7/sub-EXP2-4-7_ses-EXP2-4-7_ecephys+image.nwb: 1 issue
+2026-12-18 13:08:27,922 [    INFO] [8/93] sub-EXP2-4-10/sub-EXP2-4-10_ses-EXP2-4-10_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:08:37,169 [    INFO] [9/93] sub-EXP2-3-5/sub-EXP2-3-5_ses-EXP2-3-5_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:08:53,755 [    INFO] [10/93] sub-EXP2-4-5/sub-EXP2-4-5_ses-EXP2-4-5_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:08:55,597 [    INFO] [11/93] sub-EXP3-0-Pfus-10/sub-EXP3-0-Pfus-10_ses-EXP3-0-Pfus-10_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:08:58,815 [    INFO] [12/93] sub-EXP3-0-Pfus-11/sub-EXP3-0-Pfus-11_ses-EXP3-0-Pfus-11_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:09:07,303 [    INFO] [13/93] sub-EXP3-0-Pfus-01/sub-EXP3-0-Pfus-01_ses-EXP3-0-Pfus-01_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:09:18,145 [    INFO] [14/93] sub-EXP2-4-16/sub-EXP2-4-16_ses-EXP2-4-16_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:09:20,715 [    INFO] [15/93] sub-EXP2-4-11/sub-EXP2-4-11_ses-EXP2-4-11_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:09:22,229 [    INFO] [16/93] sub-EXP2-4-14/sub-EXP2-4-14_ses-EXP2-4-14_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:09:24,616 [    INFO] [17/93] sub-EXP2-4-17/sub-EXP2-4-17_ses-EXP2-4-17_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:09:33,798 [    INFO] [18/93] sub-EXP2-3-3/sub-EXP2-3-3_ses-EXP2-3-3_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:09:53,253 [    INFO] [19/93] sub-EXP3-0-Pfus-08/sub-EXP3-0-Pfus-08_ses-EXP3-0-Pfus-08_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:10:14,015 [    INFO] [20/93] sub-8-Aug-25/sub-8-Aug-25_ses-8-Aug-25_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:10:14,917 [    INFO] [21/93] sub-EXP2-4-3/sub-EXP2-4-3_ses-EXP2-4-3_ecephys+image.nwb: 1 issue
+2026-12-18 13:10:15,365 [    INFO] [22/93] sub-EXP2-4-20/sub-EXP2-4-20_ses-EXP2-4-20_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:10:18,001 [    INFO] [23/93] sub-EXP2-4-1/sub-EXP2-4-1_ses-EXP2-4-1_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:10:19,404 [    INFO] [24/93] sub-EXP2-4-12/sub-EXP2-4-12_ses-EXP2-4-12_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:10:29,126 [    INFO] [25/93] sub-EXP2-4-15/sub-EXP2-4-15_ses-EXP2-4-15_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:10:34,216 [    INFO] [26/93] sub-CR36/sub-CR36_ses-CR36_ecephys+image.nwb: 1 issue
+2026-12-18 13:10:34,355 [    INFO] [27/93] sub-EXP2-4-9/sub-EXP2-4-9_ses-EXP2-4-9_ecephys+image/7de5c4c1-ead0-41e7-ae60-5cf4f849d7d6_external_file_0.mp4: OK
+2026-12-18 13:10:34,422 [    INFO] [28/93] sub-EXP2-4-9/sub-EXP2-4-9_ses-EXP2-4-9_ecephys+image/133d4373-c08e-4cce-a142-6f1c08dd3982_external_file_0.mp4: OK
+2026-12-18 13:10:34,489 [    INFO] [29/93] sub-EXP3-0-Pfus-07/sub-EXP3-0-Pfus-07_ses-EXP3-0-Pfus-07_ecephys+image/228567fe-2a9d-4dcb-a500-3a2e10104df1_external_file_0.mp4: OK
+2026-12-18 13:10:34,558 [    INFO] [30/93] sub-EXP3-0-Pfus-07/sub-EXP3-0-Pfus-07_ses-EXP3-0-Pfus-07_ecephys+image/7c1ddaed-ec13-4b80-9c4f-3f52a2f78172_external_file_0.mp4: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:10:45,746 [    INFO] [31/93] sub-EXP3-0-Pfus-09/sub-EXP3-0-Pfus-09_ses-EXP3-0-Pfus-09_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:10:47,296 [    INFO] [32/93] sub-EXP2-3-4/sub-EXP2-3-4_ses-EXP2-3-4_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:11:10,050 [    INFO] [33/93] sub-EXP2-4-19/sub-EXP2-4-19_ses-EXP2-4-19_ecephys+image.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'ExternalVideo': Either external_file or data must be specified (not None), but not both.
+  warn(error_msg)
+2026-12-18 13:11:33,369 [    INFO] [34/93] sub-NH1/sub-NH1_ses-NH1_ecephys+image.nwb: 1 issue
+2026-12-18 13:11:33,649 [    INFO] [35/93] sub-14-Aug-25/sub-14-Aug-25_ses-14-Aug-25_ecephys+image.nwb: 1 issue
+2026-12-18 13:11:33,710 [    INFO] [36/93] sub-EXP2-4-4/sub-EXP2-4-4_ses-EXP2-4-4_ecephys+image/27535115-4008-4394-b6db-37d9c4f9b764_external_file_0.mp4: OK
+2026-12-18 13:11:33,776 [    INFO] [37/93] sub-EXP2-4-4/sub-EXP2-4-4_ses-EXP2-4-4_ecephys+image/4585744d-9731-4d1c-ba62-261def158b12_external_file_0.mp4: OK
+2026-12-18 13:11:33,840 [    INFO] [38/93] sub-EXP2-4-6/sub-EXP2-4-6_ses-EXP2-4-6_ecephys+image/c45deba5-036e-411d-8440-15468dc5b08a_external_file_0.mp4: OK
+2026-12-18 13:11:33,901 [    INFO] [39/93] sub-EXP2-4-6/sub-EXP2-4-6_ses-EXP2-4-6_ecephys+image/f2b5e571-3af0-422c-ada3-3d62338abfcf_external_file_0.mp4: OK
+2026-12-18 13:11:33,966 [    INFO] [40/93] sub-EXP2-4-10/sub-EXP2-4-10_ses-EXP2-4-10_ecephys+image/57118a26-7316-4c5b-ac50-c6c2f2a43745_external_file_0.mp4: OK
+2026-12-18 13:11:34,030 [    INFO] [41/93] sub-EXP2-4-10/sub-EXP2-4-10_ses-EXP2-4-10_ecephys+image/a754500f-69e5-4807-9b34-745819e1f964_external_file_0.mp4: OK
+2026-12-18 13:11:34,094 [    INFO] [42/93] sub-EXP2-4-7/sub-EXP2-4-7_ses-EXP2-4-7_ecephys+image/79f1f9dd-88c0-4fb0-9fa0-4e93b16108c3_external_file_0.mp4: OK
+2026-12-18 13:11:34,155 [    INFO] [43/93] sub-EXP2-4-7/sub-EXP2-4-7_ses-EXP2-4-7_ecephys+image/338652bc-04bf-474c-8375-24549c548400_external_file_0.mp4: OK
+2026-12-18 13:11:34,221 [    INFO] [44/93] sub-EXP3-0-Pfus-12/sub-EXP3-0-Pfus-12_ses-EXP3-0-Pfus-12_ecephys+image/f93d3bbb-082d-4999-a639-01e8627f80a9_external_file_0.mp4: OK
+2026-12-18 13:11:34,281 [    INFO] [45/93] sub-EXP3-0-Pfus-12/sub-EXP3-0-Pfus-12_ses-EXP3-0-Pfus-12_ecephys+image/dda595e1-dc86-4635-a726-1fa69c7c7fe2_external_file_0.mp4: OK
+2026-12-18 13:11:34,343 [    INFO] [46/93] sub-EXP2-4-18/sub-EXP2-4-18_ses-EXP2-4-18_ecephys+image/e5021b53-3a51-44d8-9c62-96e93f6790bf_external_file_0.mp4: OK
+2026-12-18 13:11:34,402 [    INFO] [47/93] sub-EXP2-4-18/sub-EXP2-4-18_ses-EXP2-4-18_ecephys+image/0ce1d5d1-3fb1-4128-87d1-f9f3101b7c7a_external_file_0.mp4: OK
+2026-12-18 13:11:34,464 [    INFO] [48/93] sub-EXP2-4-5/sub-EXP2-4-5_ses-EXP2-4-5_ecephys+image/463d8051-1c79-472f-ade7-e8733799eb5e_external_file_0.mp4: OK
+2026-12-18 13:11:34,524 [    INFO] [49/93] sub-EXP2-4-5/sub-EXP2-4-5_ses-EXP2-4-5_ecephys+image/af7076a2-2e84-4e88-bb75-87f7292f6ee0_external_file_0.mp4: OK
+2026-12-18 13:11:34,585 [    INFO] [50/93] sub-EXP2-4-11/sub-EXP2-4-11_ses-EXP2-4-11_ecephys+image/f4970c6d-d8a0-403d-bad9-e32c40c00c62_external_file_0.mp4: OK
+2026-12-18 13:11:34,644 [    INFO] [51/93] sub-EXP2-4-11/sub-EXP2-4-11_ses-EXP2-4-11_ecephys+image/1588ff0f-3b71-4b3d-ae08-f60bd886354f_external_file_0.mp4: OK
+2026-12-18 13:11:34,706 [    INFO] [52/93] sub-EXP2-3-5/sub-EXP2-3-5_ses-EXP2-3-5_ecephys+image/e4f7ac94-af00-4f4a-832a-d55cbeecc062_external_file_0.mp4: OK
+2026-12-18 13:11:34,769 [    INFO] [53/93] sub-EXP2-3-5/sub-EXP2-3-5_ses-EXP2-3-5_ecephys+image/40bafcb2-790b-4e17-b80d-0f0b3f19603a_external_file_0.mp4: OK
+2026-12-18 13:11:34,834 [    INFO] [54/93] sub-EXP3-0-Pfus-10/sub-EXP3-0-Pfus-10_ses-EXP3-0-Pfus-10_ecephys+image/ed8a5e94-554b-432d-a1b1-67e3691f3e6a_external_file_0.mp4: OK
+2026-12-18 13:11:34,895 [    INFO] [55/93] sub-EXP3-0-Pfus-10/sub-EXP3-0-Pfus-10_ses-EXP3-0-Pfus-10_ecephys+image/341c4ba7-7280-4f2b-86fb-f1792237475b_external_file_0.mp4: OK
+2026-12-18 13:11:34,961 [    INFO] [56/93] sub-EXP2-4-16/sub-EXP2-4-16_ses-EXP2-4-16_ecephys+image/6d9368db-9230-4d9e-8b7c-9722e8a9f8f2_external_file_0.mp4: OK
+2026-12-18 13:11:35,026 [    INFO] [57/93] sub-EXP2-4-16/sub-EXP2-4-16_ses-EXP2-4-16_ecephys+image/ac1bdf58-0fec-4024-8b89-ff199a120478_external_file_0.mp4: OK
+2026-12-18 13:11:35,091 [    INFO] [58/93] sub-EXP3-0-Pfus-11/sub-EXP3-0-Pfus-11_ses-EXP3-0-Pfus-11_ecephys+image/60602a52-0ed6-42cb-9a6c-aa81b5615854_external_file_0.mp4: OK
+2026-12-18 13:11:35,157 [    INFO] [59/93] sub-EXP3-0-Pfus-11/sub-EXP3-0-Pfus-11_ses-EXP3-0-Pfus-11_ecephys+image/485c60de-058f-4c52-b040-dee8938368df_external_file_0.mp4: OK
+2026-12-18 13:11:35,221 [    INFO] [60/93] sub-EXP2-4-17/sub-EXP2-4-17_ses-EXP2-4-17_ecephys+image/c896e0fc-11f1-4736-a6f4-02e408927608_external_file_0.mp4: OK
+2026-12-18 13:11:35,282 [    INFO] [61/93] sub-EXP2-4-17/sub-EXP2-4-17_ses-EXP2-4-17_ecephys+image/f2b5f2fd-fe1b-4924-a517-6c3c11a8f2df_external_file_0.mp4: OK
+2026-12-18 13:11:35,348 [    INFO] [62/93] sub-EXP2-4-14/sub-EXP2-4-14_ses-EXP2-4-14_ecephys+image/6f8a3a9c-9f34-414e-a2f4-956933cd6838_external_file_0.mp4: OK
+2026-12-18 13:11:35,410 [    INFO] [63/93] sub-EXP2-4-14/sub-EXP2-4-14_ses-EXP2-4-14_ecephys+image/c1bfcde6-fbed-4926-bd26-64ff18ce72c0_external_file_0.mp4: OK
+2026-12-18 13:11:35,472 [    INFO] [64/93] sub-EXP3-0-Pfus-01/sub-EXP3-0-Pfus-01_ses-EXP3-0-Pfus-01_ecephys+image/af18376d-f4de-41c9-842a-0e89e71c5fcc_external_file_0.mp4: OK
+2026-12-18 13:11:35,534 [    INFO] [65/93] sub-EXP3-0-Pfus-01/sub-EXP3-0-Pfus-01_ses-EXP3-0-Pfus-01_ecephys+image/316d91b7-2180-47bd-96db-b506cbf3c834_external_file_0.mp4: OK
+2026-12-18 13:11:35,598 [    INFO] [66/93] sub-8-Aug-25/sub-8-Aug-25_ses-8-Aug-25_ecephys+image/92efd298-3d88-4d8d-89f6-133f2f5982e2_external_file_0.mp4: OK
+2026-12-18 13:11:35,661 [    INFO] [67/93] sub-8-Aug-25/sub-8-Aug-25_ses-8-Aug-25_ecephys+image/c3a8152b-70c4-47b2-87dd-dadb180a8197_external_file_0.mp4: OK
+2026-12-18 13:11:35,727 [    INFO] [68/93] sub-EXP2-3-3/sub-EXP2-3-3_ses-EXP2-3-3_ecephys+image/784d98ff-bb6e-4d90-a921-6bd95780b27b_external_file_0.mp4: OK
+2026-12-18 13:11:35,792 [    INFO] [69/93] sub-EXP2-3-3/sub-EXP2-3-3_ses-EXP2-3-3_ecephys+image/a46b60fa-45b3-4168-a6cf-44461549f34a_external_file_0.mp4: OK
+2026-12-18 13:11:35,853 [    INFO] [70/93] sub-EXP2-4-3/sub-EXP2-4-3_ses-EXP2-4-3_ecephys+image/ffc7f4f8-d7d3-4262-abf6-04539c16cae5_external_file_0.mp4: OK
+2026-12-18 13:11:35,913 [    INFO] [71/93] sub-EXP2-4-3/sub-EXP2-4-3_ses-EXP2-4-3_ecephys+image/0ed1a53c-810f-4a26-ab0f-55eb1a57a99c_external_file_0.mp4: OK
+2026-12-18 13:11:35,976 [    INFO] [72/93] sub-EXP2-4-20/sub-EXP2-4-20_ses-EXP2-4-20_ecephys+image/f7bdd2a2-33d9-4fe1-8aa8-eb6f4ba0007e_external_file_0.mp4: OK
+2026-12-18 13:11:36,037 [    INFO] [73/93] sub-EXP2-4-20/sub-EXP2-4-20_ses-EXP2-4-20_ecephys+image/960f0bbf-4620-495f-ad5d-a72569046489_external_file_0.mp4: OK
+2026-12-18 13:11:36,102 [    INFO] [74/93] sub-CR36/sub-CR36_ses-CR36_ecephys+image/33aaca45-9599-4c4e-8945-ae2af5571f97_external_file_0.mp4: OK
+2026-12-18 13:11:36,166 [    INFO] [75/93] sub-CR36/sub-CR36_ses-CR36_ecephys+image/88d256aa-4433-4e91-b0e0-000e4d33a3e6_external_file_0.mp4: OK
+2026-12-18 13:11:36,232 [    INFO] [76/93] sub-EXP3-0-Pfus-08/sub-EXP3-0-Pfus-08_ses-EXP3-0-Pfus-08_ecephys+image/bb502d1f-05a0-4e52-9613-fe78c28c5b65_external_file_0.mp4: OK
+2026-12-18 13:11:36,292 [    INFO] [77/93] sub-EXP3-0-Pfus-08/sub-EXP3-0-Pfus-08_ses-EXP3-0-Pfus-08_ecephys+image/7e1be045-6c37-4ed2-9733-95e81525a510_external_file_0.mp4: OK
+2026-12-18 13:11:36,357 [    INFO] [78/93] sub-EXP2-4-1/sub-EXP2-4-1_ses-EXP2-4-1_ecephys+image/229312b8-f275-4ab7-9738-3408f6f9272f_external_file_0.mp4: OK
+2026-12-18 13:11:36,419 [    INFO] [79/93] sub-EXP2-4-1/sub-EXP2-4-1_ses-EXP2-4-1_ecephys+image/f5f0c71c-9757-4a1c-a0a1-e5b12cd3e73e_external_file_0.mp4: OK
+2026-12-18 13:11:36,484 [    INFO] [80/93] sub-EXP2-4-12/sub-EXP2-4-12_ses-EXP2-4-12_ecephys+image/2e34096b-fac1-4f59-b3df-7c650890ad7b_external_file_0.mp4: OK
+2026-12-18 13:11:36,547 [    INFO] [81/93] sub-EXP2-4-12/sub-EXP2-4-12_ses-EXP2-4-12_ecephys+image/f71f7f91-57ac-41b7-896e-d8cfd3e38748_external_file_0.mp4: OK
+2026-12-18 13:11:36,617 [    INFO] [82/93] sub-EXP2-4-15/sub-EXP2-4-15_ses-EXP2-4-15_ecephys+image/1e690ed2-6d49-44e8-9b90-7fd03544c9ab_external_file_0.mp4: OK
+2026-12-18 13:11:36,685 [    INFO] [83/93] sub-EXP2-4-15/sub-EXP2-4-15_ses-EXP2-4-15_ecephys+image/e527d5a6-cc05-419d-af11-60bca9d8750f_external_file_0.mp4: OK
+2026-12-18 13:11:36,754 [    INFO] [84/93] sub-14-Aug-25/sub-14-Aug-25_ses-14-Aug-25_ecephys+image/5ceaca1e-c1ea-4624-a90f-0691cd27653d_external_file_0.mp4: OK
+2026-12-18 13:11:36,819 [    INFO] [85/93] sub-14-Aug-25/sub-14-Aug-25_ses-14-Aug-25_ecephys+image/0b78fa50-c80e-47d4-92dd-c540d14f4707_external_file_0.mp4: OK
+2026-12-18 13:11:36,885 [    INFO] [86/93] sub-NH1/sub-NH1_ses-NH1_ecephys+image/8e64f578-2d80-4f3d-b498-97735f19dc78_external_file_0.mp4: OK
+2026-12-18 13:11:36,948 [    INFO] [87/93] sub-NH1/sub-NH1_ses-NH1_ecephys+image/2302e053-7055-47e5-9ec6-5b995ab58e73_external_file_0.mp4: OK
+2026-12-18 13:11:37,012 [    INFO] [88/93] sub-EXP2-4-19/sub-EXP2-4-19_ses-EXP2-4-19_ecephys+image/576d40b3-4a4d-4eac-94cf-f9cfac25d637_external_file_0.mp4: OK
+2026-12-18 13:11:37,079 [    INFO] [89/93] sub-EXP2-4-19/sub-EXP2-4-19_ses-EXP2-4-19_ecephys+image/791660b3-767c-4d76-880d-9fe4fa83631a_external_file_0.mp4: OK
+2026-12-18 13:11:37,145 [    INFO] [90/93] sub-EXP3-0-Pfus-09/sub-EXP3-0-Pfus-09_ses-EXP3-0-Pfus-09_ecephys+image/41715791-0ea4-4dbb-8927-bc2cd65afcda_external_file_0.mp4: OK
+2026-12-18 13:11:37,208 [    INFO] [91/93] sub-EXP3-0-Pfus-09/sub-EXP3-0-Pfus-09_ses-EXP3-0-Pfus-09_ecephys+image/81b40a78-c340-4314-aed8-af28bab2cf78_external_file_0.mp4: OK
+2026-12-18 13:11:37,274 [    INFO] [92/93] sub-EXP2-3-4/sub-EXP2-3-4_ses-EXP2-3-4_ecephys+image/b44159d8-9dcc-4256-8197-ba847e8d201e_external_file_0.mp4: OK
+2026-12-18 13:11:37,338 [    INFO] [93/93] sub-EXP2-3-4/sub-EXP2-3-4_ses-EXP2-3-4_ecephys+image/57c4b7d3-0a02-410b-87e9-969c65d12806_external_file_0.mp4: OK
+2026-12-18 13:11:38,655 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 124
+By severity:
+  ERROR: 31
+  INFO: 93
+By validator:
+  dandi: 93
+  nwbinspector: 31
+By standard:
+  DANDI-LAYOUT: 93
+  N/A: 31
+2026-12-18 13:11:38,656 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.07.19Z-3792.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-18 13:11:39,293 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.11.39Z-15315.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000578/000578/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000578/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-18T13:11:43+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 000578 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000578 --output ./derivatives bash './code/run.sh' '.' '000578' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000578/draft/dandiset.yaml?versionId=Cga9J0jC9UnUVOTJY8qfkHsJ0gvLmp8B'
+Log files location: ./logs/duct_
+Wall Clock Time: 268.945 sec
+Memory Peak Usage (RSS): 3.3 GB
+Memory Average Usage (RSS): 2.6 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 35.1 GB
+Memory Peak Percentage: 19.20%
+Memory Average Percentage: 14.95%
+CPU Peak Usage: 504.70%
+Average CPU Usage: 82.63%
+
